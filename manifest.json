@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "All-Day Header for Multi-Day Events",
+  "version": "1.0.0",
+  "description": "Shows timed multi-day calendar events in the all-day header on the days they cover completely, instead of as a bar filling the whole day column.",
+  "author": "dtayari",
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "calendar-allday-header@dtayari",
+      "strict_min_version": "151.0"
+    }
+  },
+
+  "experiment_apis": {
+    "allDayHeader": {
+      "schema": "experiments/allDayHeader/schema.json",
+      "parent": {
+        "scopes": ["addon_parent"],
+        "paths": [["allDayHeader"]],
+        "script": "experiments/allDayHeader/implementation.js",
+        "events": ["startup"]
+      }
+    }
+  }
+}

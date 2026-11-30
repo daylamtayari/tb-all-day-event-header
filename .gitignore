@@ -1,0 +1,6 @@
+dist/
+*.xpi
+
+# Thunderbird's omni.ja extracted for reference while developing. Not part of
+# the add-on; see DEV.md for how to re-create it.
+.tb155/

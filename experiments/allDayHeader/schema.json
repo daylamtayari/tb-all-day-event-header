@@ -1,0 +1,15 @@
+[
+  {
+    "namespace": "allDayHeader",
+    "description": "Routes timed multi-day events into the all-day header on the days they cover completely. The patch installs itself from the API's onStartup, so this namespace only exposes a diagnostic.",
+    "functions": [
+      {
+        "name": "isActive",
+        "type": "function",
+        "description": "Whether the day and week views of at least one open messenger window are currently patched. Useful for checking from the add-on debugger console.",
+        "async": true,
+        "parameters": []
+      }
+    ]
+  }
+]
